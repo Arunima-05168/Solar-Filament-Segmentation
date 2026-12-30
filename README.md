@@ -290,7 +290,7 @@ Additional analytical eda_figures generated during exploratory data analysis:
 ### Environment Setup
 
 ```bash
-git clone https://github.com/sourishdey2005/solar-filament-seg.git
+git clone 
 cd solar-filament-seg
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
