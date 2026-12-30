@@ -103,8 +103,7 @@ The training target is [MAGFiLO 1.0](https://doi.org/10.1038/s41597-024-03876-y)
 Filaments are absorption structures with lower local intensity relative to the surrounding chromosphere ($\Delta \approx -10$ digital numbers).
 
 <p align="center">
-  <img src="eda_figures/E_raw_train_samples.png" alt="Raw H-Alpha full-disk solar training images" width="48%" />
-  <img src="eda_figures/F_train_with_masks.png" alt="Ground-truth filament masks overlaid on H-Alpha solar images" width="48%" />
+  
 </p>
 <p align="center"><em>Left: Representative calibrated full-disk H-Alpha samples. Right: Corresponding ground-truth polygon overlays.</em></p>
 
@@ -337,11 +336,3 @@ python src/inference.py \
 - **Test-Time Augmentation (TTA):** Four-fold inference with orthogonal flips and 90° rotations was disabled to maintain inference under 1.5 seconds per frame, sacrificing an estimated ~0.015 mean Dice.
 
 ---
-
-## Contact
-
-**Sourish Dey**
-
-- Email: sourishdey2005@gmail.com
-- LinkedIn: [linkedin.com/in/sourishdey](https://linkedin.com/in/sourishdey)
-- GitHub: [github.com/sourishdey2005](https://github.com/sourishdey2005)
