@@ -303,7 +303,7 @@ Weights are hosted as GitHub Releases to avoid large-file Git bloat:
 ```bash
 mkdir -p weights
 curl -L -o weights/best_v2.pth \
-  https://github.com/sourishdey2005/solar-filament-seg/releases/download/v1.0/best_v2.pth
+  https://github.com//solar-filament-seg/releases/download/v1.0/best_v2.pth
 ```
 
 ### Running Inference & Submission Generation
