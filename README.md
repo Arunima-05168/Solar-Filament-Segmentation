@@ -110,26 +110,26 @@ Filaments are absorption structures with lower local intensity relative to the s
 Raw training samples:
 
 <p align="center">
-  <img src="samples/train/20110425063154Uh.jpeg" alt="Train sample 1" width="30%" />
-  <img src="samples/train/20120403164114Mh.jpeg" alt="Train sample 2" width="30%" />
-  <img src="samples/train/20130805135854Bh.jpeg" alt="Train sample 3" width="30%" />
-  <br />
-  <img src="samples/train/20131013185334Ch.jpeg" alt="Train sample 4" width="30%" />
-  <img src="samples/train/20140116180214Mh.jpeg" alt="Train sample 5" width="30%" />
-  <img src="samples/train/20190805054730Lh.jpeg" alt="Train sample 6" width="30%" />
+ <img width="2048" height="2048" alt="20190805054730Lh" src="https://github.com/user-attachments/assets/1b17748d-7287-46d0-a949-26ffeb787d36" />
+<img width="2048" height="2048" alt="20140116180214Mh" src="https://github.com/user-attachments/assets/5ea7b48c-0eec-4906-9bfd-1d3c452e88ce" />
+<img width="2048" height="2048" alt="20131013185334Ch" src="https://github.com/user-attachments/assets/cae74f0a-a9e4-4b7e-a626-e611ec28dc6a" />
+<img width="2048" height="2048" alt="20130805135854Bh" src="https://github.com/user-attachments/assets/a077de37-6e08-4f41-b97c-c91e32ed00fb" />
+<img width="2048" height="2048" alt="20120403164114Mh" src="https://github.com/user-attachments/assets/a00b48fb-8ce0-4e92-a065-ae6068c42d66" />
+<img width="2048" height="2048" alt="20110425063154Uh" src="https://github.com/user-attachments/assets/a0664dd0-51c2-4e5a-8888-ea2f1e0b2128" />
+
 </p>
 <p align="center"><em>Six raw H-Alpha training observations.</em></p>
 
 Raw test samples:
 
 <p align="center">
-  <img src="samples/test/20111216103234Ch.jpeg" alt="Test sample 1" width="30%" />
-  <img src="samples/test/20120115063134Lh.jpeg" alt="Test sample 2" width="30%" />
-  <img src="samples/test/20120707070914Th.jpeg" alt="Test sample 3" width="30%" />
-  <br />
-  <img src="samples/test/20170626133730Ch.jpeg" alt="Test sample 4" width="30%" />
-  <img src="samples/test/20180726232450Bh.jpeg" alt="Test sample 5" width="30%" />
-  <img src="samples/test/20220124155050Bh.jpeg" alt="Test sample 6" width="30%" />
+<img width="2048" height="2048" alt="20220124155050Bh" src="https://github.com/user-attachments/assets/e5e76e1d-1f83-4ad1-ae82-eb1ed8efa658" />
+<img width="2048" height="2048" alt="20180726232450Bh" src="https://github.com/user-attachments/assets/b6712f5b-2c95-4923-b45b-262c3d49a065" />
+<img width="2048" height="2048" alt="20170626133730Ch" src="https://github.com/user-attachments/assets/7392d398-27d5-4b5d-bc2c-6a63473326de" />
+<img width="2048" height="2048" alt="20120707070914Th" src="https://github.com/user-attachments/assets/e1f4548b-c9a8-4ee6-9e45-a7e087c274a0" />
+<img width="2048" height="2048" alt="20120115063134Lh" src="https://github.com/user-attachments/assets/73161809-41bc-4394-9f0d-ae971444318a" />
+<img width="2048" height="2048" alt="20111216103234Ch" src="https://github.com/user-attachments/assets/1c2839a6-9529-44db-b3ee-bbd6f20ab0be" />
+
 </p>
 <p align="center"><em>Six raw H-Alpha test observations confirming test-set distribution matches training.</em></p>
 
@@ -138,7 +138,8 @@ Raw test samples:
 Inter-annotator variance serves as the theoretical label-noise ceiling ($0.72 \sim 0.78$ IoU on shared disks), driven by subjective boundary decisions along faint outer barbs.
 
 <p align="center">
-  <img src="eda_figures/G_annotator_disagreement.png" alt="Inter-annotator disagreement analysis showing IoU variation" width="60%" />
+ <img width="1800" height="2250" alt="G_annotator_disagreement" src="https://github.com/user-attachments/assets/904541c0-9eea-4337-b9ef-ccbb68b4f87f" />
+
 </p>
 <p align="center"><em>Annotator disagreement on identical solar events, illustrating uncertainty at fine boundary margins.</em></p>
 
@@ -199,7 +200,8 @@ The model had collapsed into an all-background trivial solution. The impossible 
 ### 2. The Cause: Extreme Background Bias in Patch Sampling
 
 <p align="center">
-  <img src="eda_figures/M_empty_crop_fraction.png" alt="Distribution showing 96 percent empty crops during uniform sampling" width="65%" />
+<img width="900" height="600" alt="M_empty_crop_fraction" src="https://github.com/user-attachments/assets/5e0d3259-39e8-449a-be99-a9fe1d277806" />
+
 </p>
 <p align="center"><em>Diagnostic measurement: Over 90% of uniform 512×512 tiles contained zero filament foreground.</em></p>
 
