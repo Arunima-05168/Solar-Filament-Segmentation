@@ -102,36 +102,23 @@ The training target is [MAGFiLO 1.0](https://doi.org/10.1038/s41597-024-03876-y)
 
 Filaments are absorption structures with lower local intensity relative to the surrounding chromosphere ($\Delta \approx -10$ digital numbers).
 
-<p align="center">
-  
-</p>
-<p align="center"><em>Left: Representative calibrated full-disk H-Alpha samples. Right: Corresponding ground-truth polygon overlays.</em></p>
+#### Raw Training Samples
 
-Raw training samples:
+| | | |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/1b17748d-7287-46d0-a949-26ffeb787d36" alt="20190805054730Lh" width="100%" /><br/><sub><code>20190805054730Lh</code></sub> | <img src="https://github.com/user-attachments/assets/5ea7b48c-0eec-4906-9bfd-1d3c452e88ce" alt="20140116180214Mh" width="100%" /><br/><sub><code>20140116180214Mh</code></sub> | <img src="https://github.com/user-attachments/assets/cae74f0a-a9e4-4b7e-a626-e611ec28dc6a" alt="20131013185334Ch" width="100%" /><br/><sub><code>20131013185334Ch</code></sub> |
+| <img src="https://github.com/user-attachments/assets/a077de37-6e08-4f41-b97c-c91e32ed00fb" alt="20130805135854Bh" width="100%" /><br/><sub><code>20130805135854Bh</code></sub> | <img src="https://github.com/user-attachments/assets/a00b48fb-8ce0-4e92-a065-ae6068c42d66" alt="20120403164114Mh" width="100%" /><br/><sub><code>20120403164114Mh</code></sub> | <img src="https://github.com/user-attachments/assets/a0664dd0-51c2-4e5a-8888-ea2f1e0b2128" alt="20110425063154Uh" width="100%" /><br/><sub><code>20110425063154Uh</code></sub> |
 
-<p align="center">
- <img width="2048" height="2048" alt="20190805054730Lh" src="https://github.com/user-attachments/assets/1b17748d-7287-46d0-a949-26ffeb787d36" />
-<img width="2048" height="2048" alt="20140116180214Mh" src="https://github.com/user-attachments/assets/5ea7b48c-0eec-4906-9bfd-1d3c452e88ce" />
-<img width="2048" height="2048" alt="20131013185334Ch" src="https://github.com/user-attachments/assets/cae74f0a-a9e4-4b7e-a626-e611ec28dc6a" />
-<img width="2048" height="2048" alt="20130805135854Bh" src="https://github.com/user-attachments/assets/a077de37-6e08-4f41-b97c-c91e32ed00fb" />
-<img width="2048" height="2048" alt="20120403164114Mh" src="https://github.com/user-attachments/assets/a00b48fb-8ce0-4e92-a065-ae6068c42d66" />
-<img width="2048" height="2048" alt="20110425063154Uh" src="https://github.com/user-attachments/assets/a0664dd0-51c2-4e5a-8888-ea2f1e0b2128" />
+<p align="center"><em>Six raw 2048×2048 H-Alpha training observations.</em></p>
 
-</p>
-<p align="center"><em>Six raw H-Alpha training observations.</em></p>
+#### Raw Test Samples
 
-Raw test samples:
+| | | |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/e5e76e1d-1f83-4ad1-ae82-eb1ed8efa658" alt="20220124155050Bh" width="100%" /><br/><sub><code>20220124155050Bh</code></sub> | <img src="https://github.com/user-attachments/assets/b6712f5b-2c95-4923-b45b-262c3d49a065" alt="20180726232450Bh" width="100%" /><br/><sub><code>20180726232450Bh</code></sub> | <img src="https://github.com/user-attachments/assets/7392d398-27d5-4b5d-bc2c-6a63473326de" alt="20170626133730Ch" width="100%" /><br/><sub><code>20170626133730Ch</code></sub> |
+| <img src="https://github.com/user-attachments/assets/e1f4548b-c9a8-4ee6-9e45-a7e087c274a0" alt="20120707070914Th" width="100%" /><br/><sub><code>20120707070914Th</code></sub> | <img src="https://github.com/user-attachments/assets/73161809-41bc-4394-9f0d-ae971444318a" alt="20120115063134Lh" width="100%" /><br/><sub><code>20120115063134Lh</code></sub> | <img src="https://github.com/user-attachments/assets/1c2839a6-9529-44db-b3ee-bbd6f20ab0be" alt="20111216103234Ch" width="100%" /><br/><sub><code>20111216103234Ch</code></sub> |
 
-<p align="center">
-<img width="2048" height="2048" alt="20220124155050Bh" src="https://github.com/user-attachments/assets/e5e76e1d-1f83-4ad1-ae82-eb1ed8efa658" />
-<img width="2048" height="2048" alt="20180726232450Bh" src="https://github.com/user-attachments/assets/b6712f5b-2c95-4923-b45b-262c3d49a065" />
-<img width="2048" height="2048" alt="20170626133730Ch" src="https://github.com/user-attachments/assets/7392d398-27d5-4b5d-bc2c-6a63473326de" />
-<img width="2048" height="2048" alt="20120707070914Th" src="https://github.com/user-attachments/assets/e1f4548b-c9a8-4ee6-9e45-a7e087c274a0" />
-<img width="2048" height="2048" alt="20120115063134Lh" src="https://github.com/user-attachments/assets/73161809-41bc-4394-9f0d-ae971444318a" />
-<img width="2048" height="2048" alt="20111216103234Ch" src="https://github.com/user-attachments/assets/1c2839a6-9529-44db-b3ee-bbd6f20ab0be" />
-
-</p>
-<p align="center"><em>Six raw H-Alpha test observations confirming test-set distribution matches training.</em></p>
+<p align="center"><em>Six raw 2048×2048 H-Alpha test observations confirming test-set distribution matches training.</em></p>
 
 ### Annotation Variance
 
