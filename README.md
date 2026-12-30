@@ -281,16 +281,19 @@ Additional analytical eda_figures generated during exploratory data analysis:
 | `L_bbox_aspect.png` | Bounding-box aspect ratios, confirming filaments are long and thin |
 
 <p align="center">
-  <img src="eda_figures/C_annotation_counts.png" alt="Annotation counts" width="48%" />
-  <img src="eda_figures/D_area_distribution.png" alt="Area distribution" width="48%" />
+<img width="1950" height="600" alt="C_annotation_counts" src="https://github.com/user-attachments/assets/394fcaca-812a-47ae-aff5-088881bc302b" />
+  <img width="2400" height="600" alt="D_area_distribution" src="https://github.com/user-attachments/assets/abfb759d-bd48-459c-b14d-c52f76f79b69" />
+
 </p>
 <p align="center">
-  <img src="eda_figures/H_class_labels.png" alt="Class labels" width="48%" />
-  <img src="eda_figures/K_filament_brightness.png" alt="Filament brightness" width="48%" />
+  <img width="1050" height="600" alt="H_class_labels" src="https://github.com/user-attachments/assets/bfe5be4d-5ed7-4cc3-8581-62958b8c525b" />
+<img width="1200" height="600" alt="K_filament_brightness" src="https://github.com/user-attachments/assets/b02d5138-d59b-4ff3-8173-1dc685a2bf2c" />
+
+ />
 </p>
 <p align="center">
-  <img src="eda_figures/L_bbox_aspect.png" alt="Bounding-box aspect" width="48%" />
-  <img src="eda_figures/J_intensity_train_vs_test.png" alt="Intensity train vs test" width="48%" />
+  <img width="1950" height="600" alt="L_bbox_aspect" src="https://github.com/user-attachments/assets/e67bc2ca-39ed-4461-9eab-69ae573a0930" /><img width="1950" height="600" alt="J_intensity_train_vs_test" src="https://github.com/user-attachments/assets/679b46d0-5856-4676-b3d0-dfc06828bc00" />
+
 </p>
 
 ---
